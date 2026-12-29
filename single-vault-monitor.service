@@ -1,0 +1,16 @@
+[Unit]
+Description=Lock Vault on screen lock, logout or suspend
+After=systemd-logind.service
+Requires=systemd-logind.service
+ConditionPathExists=/var/lib/single-vault/owner.json
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/python3 -I -c 'import sys; sys.path.insert(0,"/usr/local/lib/single-vault"); import monitor; monitor.main()'
+Restart=on-failure
+RestartSec=5
+UMask=0077
+# Deliberately shares the host mount namespace: unmount must affect desktop access.
+
+[Install]
+WantedBy=multi-user.target

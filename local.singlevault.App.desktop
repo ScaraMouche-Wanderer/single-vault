@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Vault
+Comment=Unlock your private files with fingerprint or password
+Exec=/usr/local/bin/single-vault
+Icon=local.singlevault.App
+Terminal=false
+Categories=System;Security;
+StartupNotify=true

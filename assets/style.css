@@ -1,0 +1,41 @@
+.vault-window { background: #f7f9f6; color: #243b37; }
+.vault-window headerbar { background: transparent; box-shadow: none; color: #455f59; }
+.vault-window .brand { font-size: 10px; font-weight: 700; letter-spacing: 2.3px; color: #70857d; }
+.vault-window .state-pill { color: #5d736b; background: #e9eee9; border: 1px solid #d7e1d8; border-radius: 20px; padding: 6px 13px; font-size: 10px; font-weight: 700; letter-spacing: 1.5px; transition: background-color 220ms ease, color 220ms ease, border-color 220ms ease; }
+.vault-window .state-pill.is-open { color: #166b50; background: #dff2e7; border-color: #bddfc9; }
+.vault-window .hero-title { font-size: 31px; font-weight: 700; letter-spacing: -1px; line-height: 1.14; color: #233f37; }
+.vault-window .hero-description { font-size: 13px; line-height: 1.6; color: #657c73; }
+.vault-window .hero-icon { animation: arrive 360ms ease-out; transition: -gtk-icon-transform 220ms ease; }
+.vault-window .hero-icon:hover { -gtk-icon-transform: rotate(-3deg) scale(1.04); }
+.vault-window .file-chip { font-size: 10px; color: #5b746a; background: #ecf0e9; border: 1px solid #e0e7dc; border-radius: 8px; padding: 8px 9px; transition: background-color 160ms ease, border-color 160ms ease; }
+.vault-window .file-chip:hover { background: #deede3; border-color: #c0d8c9; }
+.vault-window .file-chip image { -gtk-icon-size: 13px; color: #6d8e7d; }
+.vault-window .vault-primary { background-image: none; opacity: 1; background-color: #2d7059; color: #ffffff; border: 1px solid #26644e; border-radius: 13px; padding: 15px 14px; font-size: 14px; font-weight: 700; box-shadow: 0 3px 8px alpha(#285e49,.13); transition: background-color 160ms ease, box-shadow 160ms ease, border-color 160ms ease; }
+.vault-window .vault-primary:hover { background-color: #358568; border-color: #2b755b; box-shadow: 0 5px 14px alpha(#285e49,.24); }
+.vault-window .vault-primary:active, .vault-window .vault-primary.click-feedback { background-color: #21533f; box-shadow: inset 0 2px 4px alpha(#0c3325,.22); }
+.vault-window .vault-primary:disabled { background-color: #dbe5dd; color: #82968b; border-color: #d2ddd3; box-shadow: none; }
+.vault-window .vault-secondary { background-image: none; opacity: 1; background-color: #ffffff; color: #395d4f; border: 1px solid #cddcd0; border-radius: 13px; padding: 12px; box-shadow: 0 1px 3px alpha(#285e49,.04); transition: background-color 160ms ease, border-color 160ms ease, box-shadow 160ms ease; }
+.vault-window .vault-secondary:hover { background-color: #eaf3ec; border-color: #9bbcaa; box-shadow: 0 3px 8px alpha(#285e49,.10); }
+.vault-window .vault-secondary:active, .vault-window .vault-secondary.click-feedback { background-color: #dceade; box-shadow: inset 0 1px 3px alpha(#285e49,.12); }
+.vault-window .vault-primary image, .vault-window .vault-secondary image { transition: -gtk-icon-transform 140ms ease; }
+.vault-window .vault-primary:hover image, .vault-window .vault-secondary:hover image { -gtk-icon-transform: translateY(-1px); }
+.vault-window .vault-primary:active image, .vault-window .vault-secondary:active image, .vault-window .click-feedback image { -gtk-icon-transform: scale(.90); }
+.vault-window button:focus-visible { outline: 2px solid #6da98b; outline-offset: 3px; }
+.vault-window .auth-card { background: #ffffff; border: 1px solid #dce6da; border-radius: 13px; padding: 15px; box-shadow: 0 2px 7px alpha(#285e49,.04); transition: background-color 220ms ease, border-color 220ms ease, box-shadow 220ms ease; }
+.vault-window .auth-card:hover { border-color: #b5cdb9; box-shadow: 0 4px 12px alpha(#285e49,.08); }
+.vault-window .auth-card.is-busy { background: #edf6ed; border-color: #abcbb3; }
+.vault-window .auth-icon { color: #468267; transition: -gtk-icon-transform 180ms ease; }
+.vault-window .auth-card:hover .auth-icon { -gtk-icon-transform: scale(1.08); }
+.vault-window .auth-title { font-size: 12px; font-weight: 600; color: #345c48; }
+.vault-window .auth-caption { font-size: 10px; color: #6f8476; }
+.vault-window .operation-message { font-size: 11px; color: #8b642e; line-height: 1.5; }
+.vault-window .footer-note { font-size: 10px; color: #728579; }
+.vault-window .vault-footer image { color: #728579; -gtk-icon-size: 12px; }
+@keyframes arrive { from { opacity: 0; -gtk-icon-transform: translateY(6px) scale(.96); } to { opacity: 1; -gtk-icon-transform: translateY(0) scale(1); } }
+.vault-window.reduced-motion *, .vault-window.reduced-motion .hero-icon { animation: none; transition: none; }
+
+/* Compact windows keep status, actions and live operation feedback in view. */
+.vault-window.compact .vault-primary { padding: 11px 10px; font-size: 13px; }
+.vault-window.compact .vault-secondary { padding: 10px; }
+.vault-window.compact .auth-card { padding: 10px; }
+.vault-window.compact .state-pill { letter-spacing: 1px; }
